@@ -1,0 +1,26 @@
+# Never commit secrets, private keys, or sensitive lab artifacts
+.env
+.env.*
+*.key
+*.pem
+*.p12
+*.kdbx
+id_rsa*
+id_ed25519*
+
+# Large packet captures, scan dumps & temporary lab outputs
+*.pcap
+*.pcapng
+*.cap
+*.ovpn
+scans/
+pcaps/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
